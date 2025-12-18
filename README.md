@@ -1,16 +1,27 @@
-## Hi there 👋
+# Bradley Bagwell
 
-<!--
-**BradBagwell/BradBagwell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Operations | Food Safety | SOP Development
 
-Here are some ideas to get you started:
+I create clear, audit-ready SOPs and food safety systems for small manufacturers and growing food brands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Do
+- SOP and workflow documentation
+- HACCP and food safety systems
+- Sanitation and preventive maintenance programs
+- Traceability and recall planning
+- Operations process improvement
+
+  ## Languages & Translation
+- Fluent in English and Spanish
+- Professional translation of SOPs, safety manuals, training documents, and operational procedures
+- Experience ensuring technical accuracy and regulatory clarity across languages
+
+## Example Work
+See my pinned repositories below for:
+- Full SOP systems
+- Food safety documentation
+- Production logs and controls
+
+## Contact
+Email: bagwellglobal@protonmail.com
+Location: Remote / Mexico / U.S.
